@@ -3,6 +3,9 @@ name: Build Firmware (ImmortalWrt 25.12)
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 env:
   REPO_URL: https://github.com/immortalwrt/immortalwrt
   REPO_BRANCH: openwrt-25.12
